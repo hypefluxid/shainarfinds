@@ -4,4 +4,5 @@ header a{color:#fff;text-decoration:none} main{max-width:760px;margin:auto;paddi
 h1{line-height:1.25} .card{background:#fff;border:1px solid #eadfce;border-radius:14px;padding:1.1rem 1.3rem;margin:1rem 0}
 .card a{color:#315c4d;font-size:1.25rem;font-weight:bold;text-decoration:none}
 .disclosure{font-style:italic;color:#607d6b} footer{text-align:center;color:#789;padding:2rem}
-nav a{color:#ffe9c9;margin:0 .6rem}
+nav a{color:#ffe9c9;margin:0 .6rem}.cta{background:#fff;border:1px solid #eadfce;border-radius:14px;padding:1rem 1.3rem;margin-top:1.5rem}
+.cta a{display:inline-block;background:#315c4d;color:#fff;padding:.65rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:bold;margin:.3rem .4rem .3rem 0}
