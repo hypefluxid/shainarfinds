@@ -1,0 +1,7 @@
+body{font-family:Georgia,serif;margin:0;color:#263238;background:#fffaf4;line-height:1.65}
+header{background:#315c4d;color:#fff;padding:2.2rem 1.2rem;text-align:center}
+header a{color:#fff;text-decoration:none} main{max-width:760px;margin:auto;padding:1.5rem 1.2rem 3rem}
+h1{line-height:1.25} .card{background:#fff;border:1px solid #eadfce;border-radius:14px;padding:1.1rem 1.3rem;margin:1rem 0}
+.card a{color:#315c4d;font-size:1.25rem;font-weight:bold;text-decoration:none}
+.disclosure{font-style:italic;color:#607d6b} footer{text-align:center;color:#789;padding:2rem}
+nav a{color:#ffe9c9;margin:0 .6rem}
